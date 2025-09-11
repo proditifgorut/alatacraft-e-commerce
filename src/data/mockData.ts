@@ -7,7 +7,7 @@ export const products: Product[] = [
     description: 'Tas tangan klasik dari anyaman eceng gondok, ideal untuk kegiatan sehari-hari. Ringan namun kuat menampung barang esensial Anda.',
     price: 185000,
     category: 'tas',
-    image: 'img/TasTanganSerbaguna.jpg',
+    image: 'img/tastanganserbaguna.jpg',
     features: ['100% Eceng Gondok Alami', 'Desain Klasik & Abadi', 'Ringan dan Kuat'],
     popular: true,
   },
