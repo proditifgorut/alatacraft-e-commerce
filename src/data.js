@@ -12,7 +12,7 @@ const generateProducts = (count) => {
       id: faker.string.uuid(),
       title: productName,
       price: faker.commerce.price({ min: 150000, max: 750000, dec: 0 }),
-      image: `https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/F6F4F1/386641?text=${encodeURIComponent(productName.split(' ').slice(0,2).join(' '))}`,
+      image: `https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/F6F4F1/386641?text=${encodeURIComponent(productName.split(' ').slice(0,2).join(' '))}`,
       category: category,
       popular: faker.datatype.boolean(0.3) // 30% chance of being popular
     });

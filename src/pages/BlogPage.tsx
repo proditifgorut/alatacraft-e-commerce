@@ -12,7 +12,7 @@ const BlogPage: React.FC = () => {
       category: 'Dekorasi',
       date: '15 Juli 2025',
       excerpt: 'Bosan dengan penyimpanan yang itu-itu saja? Temukan cara mengubah keranjang anyam menjadi elemen dekorasi yang fungsional dan estetik.',
-      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/BC6C25/FFFFFF?text=Inspirasi+Keranjang',
+      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/BC6C25/FFFFFF?text=Inspirasi+Keranjang',
     },
     {
       id: 2,
@@ -20,7 +20,7 @@ const BlogPage: React.FC = () => {
       category: 'Cerita',
       date: '10 Juli 2025',
       excerpt: 'Selami lebih dalam bagaimana tanaman yang dianggap pengganggu ini diubah menjadi karya seni bernilai tinggi oleh para pengrajin kami.',
-      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/386641/FFFFFF?text=Proses+Anyam',
+      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/386641/FFFFFF?text=Proses+Anyam',
     },
     {
       id: 3,
@@ -28,7 +28,7 @@ const BlogPage: React.FC = () => {
       category: 'Tips',
       date: '5 Juli 2025',
       excerpt: 'Produk buatan tangan butuh perawatan khusus. Ikuti langkah-langkah mudah ini untuk menjaga produk Alatacraft Anda tetap prima.',
-      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/BC6C25/FFFFFF?text=Perawatan+Produk',
+      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/BC6C25/FFFFFF?text=Perawatan+Produk',
     },
     {
       id: 4,
@@ -36,7 +36,7 @@ const BlogPage: React.FC = () => {
       category: 'Pengrajin',
       date: '1 Juli 2025',
       excerpt: 'Setiap anyaman memiliki cerita. Kenali lebih dekat salah satu pengrajin andalan kami dan semangatnya dalam berkarya.',
-      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/386641/FFFFFF?text=Ibu+Wati',
+      image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x250/386641/FFFFFF?text=Ibu+Wati',
     },
   ];
 

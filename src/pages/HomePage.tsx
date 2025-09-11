@@ -96,7 +96,7 @@ const HomePage: React.FC = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="relative hidden lg:block"
             >
-              <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/500x500/F6F4F1/386641?text=Alatacraft" alt="Produk Alatacraft" className="rounded-full shadow-2xl" />
+              <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/500x500/F6F4F1/386641?text=Alatacraft" alt="Produk Alatacraft" className="rounded-full shadow-2xl" />
             </motion.div>
           </div>
         </div>
@@ -120,12 +120,12 @@ const HomePage: React.FC = () => {
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {programFeatures.map((feature, index) => (
+            {programFeatures.map((feature) => (
               <motion.div
-                key={index}
+                key={feature.title}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
+                transition={{ duration: 0.6, delay: 0.1 }}
               >
                 <Card className="p-6 text-center h-full bg-white">
                   <div className="flex justify-center mb-4">

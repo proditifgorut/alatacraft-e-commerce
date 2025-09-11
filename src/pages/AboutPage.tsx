@@ -4,10 +4,10 @@ import { Leaf, Heart, Users } from 'lucide-react';
 
 const AboutPage: React.FC = () => {
   const teamMembers = [
-    { name: 'Siti Aminah', role: 'Founder & CEO', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=SA' },
-    { name: 'Budi Santoso', role: 'Head of Operations', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/386641/FFFFFF?text=BS' },
-    { name: 'Rina Wulandari', role: 'Lead Designer', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=RW' },
-    { name: 'Agus Purnomo', role: 'Marketing Lead', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/386641/FFFFFF?text=AP' },
+    { name: 'Siti Aminah', role: 'Founder & CEO', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=SA' },
+    { name: 'Budi Santoso', role: 'Head of Operations', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/386641/FFFFFF?text=BS' },
+    { name: 'Rina Wulandari', role: 'Lead Designer', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=RW' },
+    { name: 'Agus Purnomo', role: 'Marketing Lead', avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/386641/FFFFFF?text=AP' },
   ];
 
   return (
@@ -23,7 +23,7 @@ const AboutPage: React.FC = () => {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
-              <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/500x600/386641/FFFFFF?text=Pengrajin" alt="Pengrajin Alatacraft" className="rounded-lg shadow-xl" />
+              <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/500x600/386641/FFFFFF?text=Pengrajin" alt="Pengrajin Alatacraft" className="rounded-lg shadow-xl" />
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
               <h2 className="text-3xl font-bold text-primary mb-4">Cerita Kami</h2>

@@ -61,7 +61,7 @@ const MasterKitPage: React.FC = () => {
       title: 'Dasbor Laporan Universal', 
       component: <div>
         <p className="text-gray-600 mb-4">Ini adalah contoh bagaimana tampilan dasbor laporan universal Anda. Hubungkan data dari Ads Manager untuk melihat semua metrik penting dalam satu tempat yang mudah dibaca.</p>
-        <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/800x450/E2E8F0/4A5568?text=Contoh+Dashboard+Laporan" alt="Dashboard Preview" className="rounded-lg w-full" />
+        <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/800x450/E2E8F0/4A5568?text=Contoh+Dashboard+Laporan" alt="Dashboard Preview" className="rounded-lg w-full" />
         <div className="text-center mt-6">
           <a href="#" target="_blank" rel="noopener noreferrer" className="inline-block bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition-colors">
             Dapatkan Template Google Looker Studio

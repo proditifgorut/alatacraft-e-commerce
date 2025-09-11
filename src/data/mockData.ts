@@ -8,7 +8,7 @@ export const products: Product[] = [
     description: 'Tas tangan klasik dari anyaman eceng gondok, ideal untuk kegiatan sehari-hari. Ringan namun kuat menampung barang esensial Anda.',
     price: 175000,
     category: 'tas',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tas+Tangan',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tas+Tangan',
     features: ['100% Eceng Gondok Alami', 'Desain Klasik & Abadi', 'Ringan dan Kuat', 'Ukuran: 28x22x10 cm'],
   },
   {
@@ -17,7 +17,7 @@ export const products: Product[] = [
     description: 'Tudung saji estetik untuk melindungi hidangan di meja makan Anda. Menjaga makanan tetap higienis dengan sirkulasi udara yang baik.',
     price: 120000,
     category: 'dapur',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Tudung+Saji',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Tudung+Saji',
     features: ['Sirkulasi Udara Baik', 'Diameter 35cm', 'Handle Ergonomis', 'Mempercantik Meja Makan'],
   },
   {
@@ -26,7 +26,7 @@ export const products: Product[] = [
     description: 'Wadah kecil yang cantik untuk menyimpan kunci, perhiasan, atau pernak-pernik kecil lainnya di meja Anda.',
     price: 75000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Wadah+Mini',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Wadah+Mini',
     features: ['Ukuran 15x15 cm', 'Anyaman Rapi dan Detail', 'Multifungsi', 'Cocok untuk Kado'],
   },
   {
@@ -35,7 +35,7 @@ export const products: Product[] = [
     description: 'Alternatif gaya untuk kantong plastik. Keranjang belanja yang kuat, luas, dan ramah lingkungan untuk kebutuhan harian Anda.',
     price: 220000,
     category: 'tas',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Keranjang+Belanja',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Keranjang+Belanja',
     features: ['Kapasitas Besar', 'Handle Kuat dan Nyaman', 'Bisa Dilipat', 'Stylish dan Etnik'],
     popular: true,
   },
@@ -45,7 +45,7 @@ export const products: Product[] = [
     description: 'Tikar anyam serbaguna untuk piknik, alas duduk di teras, atau sebagai elemen dekorasi lantai yang natural.',
     price: 250000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tikar+Anyam',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tikar+Anyam',
     features: ['Ukuran 150x200 cm', 'Mudah Digulung dan Disimpan', 'Bahan Alami yang Sejuk', 'Finishing Halus'],
   },
   {
@@ -54,7 +54,7 @@ export const products: Product[] = [
     description: 'Kotak penyimpanan dengan tutup untuk merapikan buku, mainan, atau pakaian. Desainnya yang cantik membuatnya tak perlu disembunyikan.',
     price: 190000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Kotak+Simpan',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Kotak+Simpan',
     features: ['Termasuk Tutup Anyam', 'Dapat Ditumpuk (Stackable)', 'Ukuran 30x20x15 cm', 'Rangka Kokoh'],
   },
   {
@@ -63,7 +63,7 @@ export const products: Product[] = [
     description: 'Vas bunga kering yang memberikan sentuhan rustik dan natural pada dekorasi rumah atau kantor Anda.',
     price: 95000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Vas+Bunga',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Vas+Bunga',
     features: ['Ideal untuk Bunga Kering', 'Desain Leher Botol Unik', 'Tinggi 25 cm', 'Tidak untuk Diisi Air'],
   },
   {
@@ -72,7 +72,7 @@ export const products: Product[] = [
     description: 'Dompet simpel dan etnik untuk menyimpan koin, kartu, atau uang tunai. Pas di saku dan terasa unik di tangan.',
     price: 85000,
     category: 'fashion',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Dompet',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Dompet',
     features: ['Penutup Ritsleting Aman', 'Ringan dan Kompak', 'Ukuran Saku', 'Interior Dilapisi Kain'],
   },
   {
@@ -81,7 +81,7 @@ export const products: Product[] = [
     description: 'Ubah kotak tisu biasa menjadi bagian dari dekorasi yang indah dengan tempat tisu dari anyaman eceng gondok ini.',
     price: 110000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tempat+Tisu',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tempat+Tisu',
     features: ['Ukuran Standar Kotak Tisu', 'Dasar Terbuka, Mudah Diisi Ulang', 'Finishing Halus dan Rapi', 'Menambah Estetika Ruangan'],
     popular: true,
   },
@@ -91,7 +91,7 @@ export const products: Product[] = [
     description: 'Sajikan buah-buahan segar dengan lebih estetik di meja makan atau dapur Anda menggunakan keranjang anyam ini.',
     price: 135000,
     category: 'dapur',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Keranjang+Buah',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Keranjang+Buah',
     features: ['Diameter 30 cm', 'Desain Terbuka untuk Sirkulasi Udara', 'Alas Datar yang Stabil', 'Cocok untuk Centerpiece'],
   },
   // Produk Ekspor (5)
@@ -102,7 +102,7 @@ export const products: Product[] = [
     price: 450000,
     originalPrice: 550000,
     category: 'fashion',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tas+Fashion',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Tas+Fashion',
     features: ['Kualitas Ekspor Terjamin', 'Handle dari Kulit Sapi Asli', 'Furing Kain Suede Premium', 'Desain Eksklusif Alatacraft'],
     popular: true,
   },
@@ -112,7 +112,7 @@ export const products: Product[] = [
     description: 'Tote bag yang luas dan stylish, cukup untuk membawa laptop 14 inch dan semua keperluan harian Anda dengan gaya yang ramah lingkungan.',
     price: 320000,
     category: 'tas',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Tote+Bag',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Tote+Bag',
     features: ['Muat Laptop hingga 14 inch', 'Dilengkapi Saku Dalam Beritsleting', 'Desain Minimalis Modern', 'Tali Bahu yang Nyaman'],
   },
   {
@@ -121,7 +121,7 @@ export const products: Product[] = [
     description: 'Keranjang laundry berkapasitas besar yang tidak perlu disembunyikan. Menjadi bagian dari dekorasi kamar tidur atau kamar mandi Anda.',
     price: 380000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Keranjang+Laundry',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Keranjang+Laundry',
     features: ['Kapasitas 75 Liter', 'Handle Kuat untuk Mudah Dipindahkan', 'Termasuk Tutup Anyam', 'Struktur Kokoh'],
   },
   {
@@ -130,7 +130,7 @@ export const products: Product[] = [
     description: 'Set kotak penyimpanan premium yang dapat dilipat saat tidak digunakan. Solusi cerdas untuk merapikan ruangan dengan hemat tempat.',
     price: 280000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Storage+Box',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/386641/FFFFFF?text=Storage+Box',
     features: ['Hemat Tempat Saat Disimpan', 'Rangka Kawat Baja Kokoh', 'Set Isi 2 (Besar & Kecil)', 'Label Holder di Bagian Depan'],
     popular: true,
   },
@@ -140,7 +140,7 @@ export const products: Product[] = [
     description: 'Keranjang estetik dengan desain bohemian, sempurna sebagai cover pot tanaman indoor atau untuk menyimpan selimut di ruang keluarga.',
     price: 210000,
     category: 'dekorasi',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Decorative+Basket',
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x400/BC6C25/FFFFFF?text=Decorative+Basket',
     features: ['Desain Bohemian dengan Rumbai', 'Diameter 25 cm, Tinggi 25 cm', 'Dilapisi Plastik di Bagian Dalam', 'Mempercantik Sudut Ruangan'],
   },
 ];
@@ -169,7 +169,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     testimonial: 'Dekorasi dari Alatacraft benar-benar mengubah atmosfer cafe kami. Setiap sudut jadi spot foto favorit pelanggan!',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x300/386641/FFFFFF?text=Inspirasi+Cafe'
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x300/386641/FFFFFF?text=Inspirasi+Cafe'
   },
   {
     id: '2',
@@ -194,7 +194,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     testimonial: 'Kit Pemasaran dari Alatacraft sangat membantu! Saya jadi tahu cara membuat konten yang menjual. Omzet saya naik drastis!',
-    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x300/386641/FFFFFF?text=Inspirasi+Reseller'
+    image: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/400x300/386641/FFFFFF?text=Inspirasi+Reseller'
   },
 ];
 
@@ -205,7 +205,7 @@ export const testimonials: Testimonial[] = [
     company: 'Mitra Alatacraft, Surabaya',
     role: 'Wirausahawan',
     content: 'Awalnya saya hanya jual ke tetangga. Setelah ikut program Alatacraft, saya berani pasang iklan di Instagram. Sekarang pesanan datang dari luar pulau! Omzet naik 5x lipat.',
-    avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=RW',
+    avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=RW',
     rating: 5
   },
   {
@@ -214,7 +214,7 @@ export const testimonials: Testimonial[] = [
     company: 'Mitra Alatacraft, Bandung',
     role: 'Pensiunan Produktif',
     content: 'Saya gaptek, tapi pelatihan analitiknya mudah dipahami. Saya jadi tahu iklan mana yang bagus dan mana yang harus dimatikan. Budget iklan jadi efisien!',
-    avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=BS',
+    avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=BS',
     rating: 5
   },
   {
@@ -223,16 +223,16 @@ export const testimonials: Testimonial[] = [
     company: 'Mitra Alatacraft, Yogyakarta',
     role: 'Ibu Rumah Tangga',
     content: 'Template kontennya sangat membantu! Saya tidak perlu pusing mikirin desain, tinggal edit sedikit dan posting. Produk jadi terlihat lebih profesional dan menarik.',
-    avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=SA',
+    avatar: 'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/100x100/BC6C25/FFFFFF?text=SA',
     rating: 5
   }
 ];
 
 export const clientLogos = [
-  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Mitra+Jaya',
-  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Berkah+Craft',
-  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Rumah+Anyam',
-  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Natura+Kreasi',
-  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Eco+Seller',
-  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Craft+Preneur'
+  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Mitra+Jaya',
+  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Berkah+Craft',
+  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Rumah+Anyam',
+  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Natura+Kreasi',
+  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Eco+Seller',
+  'https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/150x80/EAE7E2/62564E?text=Craft+Preneur'
 ];

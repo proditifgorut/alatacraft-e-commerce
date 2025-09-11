@@ -59,7 +59,7 @@ const MarketingKitPage: React.FC = () => {
       title: 'Dasbor Laporan Universal', 
       component: <div>
         <p className="text-gray-600 mb-4">Ini adalah contoh bagaimana tampilan dasbor laporan universal Anda. Hubungkan data dari Ads Manager untuk melihat semua metrik penting dalam satu tempat yang mudah dibaca.</p>
-        <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/800x450/EAE7E2/49413A?text=Contoh+Dashboard+Laporan" alt="Dashboard Preview" className="rounded-lg w-full" />
+        <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/800x450/EAE7E2/49413A?text=Contoh+Dashboard+Laporan" alt="Dashboard Preview" className="rounded-lg w-full" />
         <div className="text-center mt-6">
           <a href="#" target="_blank" rel="noopener noreferrer" className="inline-block bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition-colors">
             Dapatkan Template Google Looker Studio
@@ -144,9 +144,9 @@ const MarketingKitPage: React.FC = () => {
         <section className="py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="space-y-16">
-              {categories.map((category, catIndex) => (
+              {categories.map((category) => (
                 <motion.div
-                  key={catIndex}
+                  key={category.title}
                   initial={{ opacity: 0, y: 40 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
@@ -157,9 +157,9 @@ const MarketingKitPage: React.FC = () => {
                     <p className="text-base-content mt-2">{category.description}</p>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                    {category.resources.map((resource, resIndex) => (
+                    {category.resources.map((resource) => (
                       <ResourceCard
-                        key={resIndex}
+                        key={resource.id}
                         icon={resource.icon}
                         title={resource.title}
                         description={resource.description}
