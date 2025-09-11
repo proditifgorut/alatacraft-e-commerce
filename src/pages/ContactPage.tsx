@@ -3,6 +3,7 @@ import { useForm } from 'react-hook-form';
 import { motion } from 'framer-motion';
 import Button from '../components/ui/Button';
 import { CheckCircle, Mail, Phone, MapPin } from 'lucide-react';
+import { config } from '../config';
 
 type FormData = {
   name: string;
@@ -46,15 +47,15 @@ const ContactPage: React.FC = () => {
               <div className="space-y-4">
                 <div className="flex items-center space-x-3 text-base-content">
                   <Mail size={20} className="text-accent"/>
-                  <span>mitra@alatacraft.com</span>
+                  <span>mitracraft@unisgu.ac.id</span>
                 </div>
                 <div className="flex items-center space-x-3 text-base-content">
                   <Phone size={20} className="text-accent"/>
-                  <span>+62 812-9876-5432</span>
+                  <span>+{config.whatsapp.generalInquiry}</span>
                 </div>
                 <div className="flex items-center space-x-3 text-base-content">
                   <MapPin size={20} className="text-accent"/>
-                  <span>Yogyakarta, Indonesia</span>
+                  <span>Limboto, Gorontalo, Indonesia</span>
                 </div>
               </div>
             </motion.div>

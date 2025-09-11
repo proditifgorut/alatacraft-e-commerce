@@ -64,11 +64,11 @@ const Footer: React.FC = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail size={16} />
-                <span className="text-gray-300">mitra@alatacraft.com</span>
+                <span className="text-gray-300">mitracraft@unisgu.ac.id</span>
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin size={16} />
-                <span className="text-gray-300">Yogyakarta, Indonesia</span>
+                <span className="text-gray-300">Limboto, Gorontalo, Indonesia</span>
               </div>
             </div>
           </div>

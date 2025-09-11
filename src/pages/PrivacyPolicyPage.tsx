@@ -31,7 +31,7 @@ const PrivacyPolicyPage: React.FC = () => {
           </p>
           <h2>Hubungi Kami</h2>
           <p>
-            Untuk informasi lebih lanjut tentang praktik privasi kami, jika Anda memiliki pertanyaan, atau jika Anda ingin mengajukan keluhan, silakan hubungi kami melalui email di <a href="mailto:mitra@alatacraft.com">mitra@alatacraft.com</a>.
+            Untuk informasi lebih lanjut tentang praktik privasi kami, jika Anda memiliki pertanyaan, atau jika Anda ingin mengajukan keluhan, silakan hubungi kami melalui email di <a href="mailto:mitracraft@unisgu.ac.id">mitracraft@unisgu.ac.id</a>.
           </p>
         </div>
       </div>

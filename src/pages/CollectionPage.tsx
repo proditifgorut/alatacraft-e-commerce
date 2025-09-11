@@ -6,6 +6,7 @@ import Card from '../components/ui/Card';
 import { products } from '../data/mockData';
 import { useCart } from '../context/CartContext';
 import { Product } from '../types';
+import { config } from '../config';
 
 const CollectionPage: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -44,7 +45,7 @@ const CollectionPage: React.FC = () => {
 
   const handleWhatsAppOrder = (product: Product) => {
     const message = encodeURIComponent(`Halo Alatacraft, saya tertarik untuk memesan produk ini: ${product.title} (${formatPrice(product.price)})`);
-    window.open(`https://wa.me/6281354803858?text=${message}`, '_blank');
+    window.open(`https://wa.me/${config.whatsapp.mainNumber}?text=${message}`, '_blank');
   };
 
   return (

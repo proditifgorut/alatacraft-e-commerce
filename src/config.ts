@@ -1,7 +1,7 @@
 export const config = {
   whatsapp: {
     mainNumber: '6281354803858',
-    generalInquiry: '6281298765432',
+    generalInquiry: '6281354803858',
     orderMessage: (productTitle: string, productPrice: string) => 
       `Halo Alatacraft, saya tertarik untuk memesan produk ini: ${productTitle} (${productPrice})`,
     generalMessage: 'Halo! Saya tertarik dengan produk kerajinan dari Alatacraft.',

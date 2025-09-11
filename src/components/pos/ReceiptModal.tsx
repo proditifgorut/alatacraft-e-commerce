@@ -60,7 +60,7 @@ const ReceiptModal: React.FC<ReceiptModalProps> = ({ isOpen, onClose, order }) =
               <div ref={receiptRef} className="font-mono text-xs text-black">
                 <div className="text-center mb-4">
                   <h3 className="font-bold text-sm">Alatacraft</h3>
-                  <p>Yogyakarta, Indonesia</p>
+                  <p>Limboto, Gorontalo, Indonesia</p>
                   <p>{new Date(order.createdAt).toLocaleString('id-ID')}</p>
                   <p>ID: {order.id}</p>
                 </div>
