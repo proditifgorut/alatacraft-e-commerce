@@ -96,7 +96,7 @@ const HomePage: React.FC = () => {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="relative hidden lg:block"
             >
-              <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/500x500/F6F4F1/386641?text=Alatacraft" alt="Produk Alatacraft" className="rounded-full shadow-2xl" />
+              <img src="/img/TasTanganSerbaguna.jpg" alt="Produk Alatacraft" className="rounded-full shadow-2xl aspect-square object-cover" />
             </motion.div>
           </div>
         </div>
