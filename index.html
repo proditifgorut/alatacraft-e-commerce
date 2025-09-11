@@ -8,43 +8,300 @@
     <meta name="description" content="Temukan koleksi kerajinan eceng gondok otentik dari Alatacraft. Dapatkan juga kit pemasaran digital untuk membantu Anda menjual produk kerajinan secara online." />
     <meta name="author" content="Alatacraft" />
 
-    <meta property="og:title" content="Alatacraft - Karya Alam, Sentuhan Tangan" />
-    <meta property="og:description" content="Temukan koleksi kerajinan eceng gondok otentik dari Alatacraft. Dapatkan juga kit pemasaran digital untuk membantu Anda menjual produk kerajinan secara online." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://alatacraft.com" />
-    <meta property="og:image" content="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/1200x630/386641/FFFFFF?text=Alatacraft" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />	
-    <meta property="og:image:alt" content="Alatacraft - Kerajinan Eceng Gondok Otentik" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Alatacraft - Karya Alam, Sentuhan Tangan" />
-    <meta name="twitter:description" content="Temukan koleksi kerajinan eceng gondok otentik dan ramah lingkungan dari Alatacraft." />
-    <meta name="twitter:site" content="@alatacraft" />
-    <meta name="twitter:image" content="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/1200x630/386641/FFFFFF?text=Alatacraft" />
-
-    <link rel="canonical" href="https://alatacraft.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Alatacraft",
-      "url": "https://alatacraft.com",
-      "description": "Platform untuk menemukan dan memasarkan kerajinan eceng gondok otentik dari pengrajin lokal Indonesia.",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Alatacraft"
-      }
-    }
-    </script>
-
+    
+    <link rel="stylesheet" href="/src/index.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body class="font-poppins text-base-content bg-secondary">
+    <!-- Header -->
+    <header id="header" class="bg-secondary shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+          <a href="#/" class="flex items-center space-x-2">
+            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+              <i data-lucide="leaf" class="text-white"></i>
+            </div>
+            <div>
+              <h1 class="text-xl font-bold text-primary font-poppins">Alatacraft</h1>
+            </div>
+          </a>
+
+          <nav class="hidden lg:flex items-center space-x-6">
+            <a href="#/" class="nav-link text-sm font-medium transition-colors duration-200 flex items-center space-x-1 text-base-content hover:text-accent" data-route="/">Beranda</a>
+            <a href="#/katalog-produk" class="nav-link text-sm font-medium transition-colors duration-200 flex items-center space-x-1 text-base-content hover:text-accent" data-route="/katalog-produk">Katalog Produk</a>
+            <a href="#/mastery-ads" class="nav-link text-sm font-medium transition-colors duration-200 flex items-center space-x-1 text-base-content hover:text-accent" data-route="/mastery-ads">Mastery Ads</a>
+            <a href="#/pos" class="nav-link text-sm font-medium transition-colors duration-200 flex items-center space-x-1 text-base-content hover:text-accent" data-route="/pos">POS Kasir</a>
+            <a href="#/tentang-kami" class="nav-link text-sm font-medium transition-colors duration-200 flex items-center space-x-1 text-base-content hover:text-accent" data-route="/tentang-kami">Tentang</a>
+          </nav>
+
+          <div class="flex items-center space-x-4">
+            <a href="#/keranjang" class="relative p-2 text-base-content hover:text-accent transition-colors">
+              <i data-lucide="shopping-cart"></i>
+              <span id="cart-item-count" class="hidden absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-white text-xs font-bold">0</span>
+            </a>
+            <div class="hidden lg:flex">
+              <a href="#/jadi-mitra" class="bg-accent text-white px-6 py-2 rounded-lg hover:bg-orange-700 transition-colors duration-200 font-medium">
+                Jadi Mitra
+              </a>
+            </div>
+            <button id="mobile-menu-button" class="lg:hidden p-2 rounded-md text-base-content hover:text-accent">
+              <i data-lucide="menu"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-secondary border-t">
+          <div class="px-4 py-2 space-y-1">
+            <a href="#/" class="nav-link block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200 text-base-content hover:text-accent hover:bg-gray-100" data-route="/">Beranda</a>
+            <a href="#/katalog-produk" class="nav-link block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200 text-base-content hover:text-accent hover:bg-gray-100" data-route="/katalog-produk">Katalog Produk</a>
+            <a href="#/mastery-ads" class="nav-link block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200 text-base-content hover:text-accent hover:bg-gray-100" data-route="/mastery-ads">Mastery Ads</a>
+            <a href="#/pos" class="nav-link block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200 text-base-content hover:text-accent hover:bg-gray-100" data-route="/pos">POS Kasir</a>
+            <a href="#/tentang-kami" class="nav-link block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200 text-base-content hover:text-accent hover:bg-gray-100" data-route="/tentang-kami">Tentang</a>
+            <a href="#/jadi-mitra" class="block w-full mt-4 bg-accent text-white px-3 py-2 rounded-md text-center font-medium hover:bg-orange-700 transition-colors duration-200">
+              Jadi Mitra
+            </a>
+          </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+      <!-- Home Page -->
+      <section id="home-page" class="page-section">
+        <div class="relative bg-gradient-to-br from-primary to-green-800 text-white overflow-hidden">
+          <div class="absolute inset-0 bg-black opacity-30"></div>
+          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              <div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                  Karya Alam, Sentuhan Tangan. <span class="text-accent">Keindahan Otentik</span> di Rumah Anda.
+                </h1>
+                <p class="text-xl text-gray-200 mb-8 leading-relaxed">
+                  Temukan koleksi kerajinan eceng gondok premium yang dibuat dengan sepenuh hati oleh para pengrajin lokal.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                  <a href="#/katalog-produk" class="bg-accent text-white px-8 py-4 text-lg font-medium rounded-lg transition-all duration-200 inline-flex items-center justify-center active:scale-95 hover:bg-orange-700 shadow-lg hover:shadow-xl space-x-2 w-full sm:w-auto">
+                    <span>Lihat Koleksi</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="relative hidden lg:block">
+                <img src="https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://img-wrapper.vercel.app/image?url=https://placehold.co/500x500/F6F4F1/386641?text=Alatacraft" alt="Produk Alatacraft" class="rounded-full shadow-2xl" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="py-20 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+              <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Produk Unggulan Kami</h2>
+              <p class="text-lg text-base-content max-w-3xl mx-auto">Koleksi terbaik yang paling diminati, siap untuk Anda miliki.</p>
+            </div>
+            <div id="featured-products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              <!-- Featured products will be injected here by JS -->
+            </div>
+          </div>
+        </div>
+        <div class="bg-secondary py-20">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+              <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Mitra Pembayaran & Pengiriman Terpercaya</h2>
+              <p class="text-lg text-base-content max-w-3xl mx-auto">Kami bekerja sama dengan penyedia layanan terbaik untuk kenyamanan dan keamanan transaksi Anda.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+              <!-- Payment Partners -->
+              <div>
+                <h3 class="text-xl font-semibold text-center text-primary mb-6">Metode Pembayaran</h3>
+                <div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-4">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/bca.co.id" alt="BCA" class="h-8 md:h-10 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/bankmandiri.co.id" alt="Mandiri" class="h-8 md:h-10 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/bri.co.id" alt="BRI" class="h-8 md:h-10 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/ovo.id" alt="OVO" class="h-10 md:h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/go-pay.co.id" alt="GoPay" class="h-6 md:h-8 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/dana.id" alt="Dana" class="h-6 md:h-8 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                </div>
+              </div>
+              <!-- Shipping Partners -->
+              <div>
+                <h3 class="text-xl font-semibold text-center text-primary mb-6">Agen Pengiriman</h3>
+                <div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-4">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/jne.co.id" alt="JNE" class="h-10 md:h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/jet.co.id" alt="J&T Express" class="h-8 md:h-10 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/sicepat.com" alt="SiCepat" class="h-10 md:h-12 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                  <img src="https://img-wrapper.vercel.app/image?url=https://logo.clearbit.com/anteraja.id" alt="Anteraja" class="h-8 md:h-10 object-contain grayscale hover:grayscale-0 transition-all duration-300">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collection Page -->
+      <section id="collection-page" class="page-section hidden">
+        <div class="py-8 bg-white shadow-sm sticky top-[88px] z-40">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="collection-filters" class="flex items-center space-x-4 overflow-x-auto pb-2">
+               <i data-lucide="filter" class="w-5 h-5 text-gray-600 flex-shrink-0"></i>
+               <!-- Filter buttons will be injected here by JS -->
+            </div>
+          </div>
+        </div>
+        <div class="py-12">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+              <!-- Products will be injected here by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Mastery Ads Page -->
+      <section id="mastery-ads-page" class="page-section hidden">
+        <div class="relative bg-gradient-to-br from-primary to-green-800 text-white py-20">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+              Mastery Ads Media Sosial Marketing
+            </h1>
+            <p class="text-xl text-gray-200 max-w-3xl mx-auto">
+              Toolkit lengkap untuk membantu Anda memasarkan dan menjual produk kerajinan eceng gondok secara online seperti seorang profesional.
+            </p>
+          </div>
+        </div>
+        <div class="py-16">
+          <div id="mastery-ads-content" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            <!-- Mastery Ads content will be injected here by JS -->
+          </div>
+        </div>
+      </section>
+      
+      <!-- POS Page -->
+      <section id="pos-page" class="page-section hidden">
+        <div class="h-[calc(100vh-88px)] grid grid-cols-1 lg:grid-cols-12 bg-gray-100">
+          <!-- Product Grid (Left) -->
+          <div class="lg:col-span-7 xl:col-span-8 p-4 flex flex-col">
+            <div class="mb-4">
+              <div class="relative">
+                <input id="pos-search-input" type="text" placeholder="Cari produk..." class="w-full pl-10 pr-4 py-2 border rounded-lg">
+                <i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400"></i>
+              </div>
+            </div>
+            <div id="pos-product-grid" class="flex-grow overflow-y-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-5 gap-4 pr-2">
+              <!-- POS Products will be injected here by JS -->
+            </div>
+          </div>
+          <!-- Transaction (Right) -->
+          <div class="lg:col-span-5 xl:col-span-4 bg-white flex flex-col h-full shadow-lg">
+            <div id="pos-cart" class="flex-grow overflow-y-auto p-4 space-y-3">
+              <!-- POS Cart items will be injected here by JS -->
+            </div>
+            <div id="pos-summary" class="p-4 border-t bg-gray-50">
+              <!-- POS Summary will be injected here by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cart Page -->
+      <section id="cart-page" class="page-section hidden">
+        <div class="bg-white min-h-screen py-12 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl font-bold text-primary mb-8">Keranjang Belanja Anda</h1>
+            <div id="cart-content">
+               <!-- Cart items will be injected here by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Checkout Page -->
+      <section id="checkout-page" class="page-section hidden">
+        <div class="bg-white min-h-screen py-12 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div id="checkout-content">
+              <!-- Checkout content will be injected here by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Order Confirmation Page -->
+      <section id="order-confirmation-page" class="page-section hidden">
+        <div class="bg-white min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-md w-full text-center bg-gray-50 p-10 rounded-xl shadow-lg">
+            <i data-lucide="check-circle" class="mx-auto h-20 w-20 text-green-500"></i>
+            <h1 class="text-3xl font-bold text-primary mt-6 mb-2">Pesanan Diterima!</h1>
+            <p class="text-gray-600 mb-6">Terima kasih telah berbelanja. Kami akan segera memproses pesanan Anda.</p>
+            <div id="confirmation-order-id" class="text-sm text-gray-500 mb-8"></div>
+            <a href="#/" class="bg-primary text-white px-8 py-3 rounded-lg hover:bg-green-800 transition-colors">Kembali ke Beranda</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Page -->
+      <section id="about-page" class="page-section hidden">
+         <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto">
+              <h1 class="text-3xl font-bold text-primary mb-4">Tentang Alatacraft</h1>
+              <p class="text-lg text-gray-700 leading-relaxed">Alatacraft lahir dari sebuah keprihatinan dan sebuah mimpi. Kami melihat eceng gondok, yang sering dianggap sebagai gulma, ternyata memiliki potensi luar biasa di tangan para pengrajin terampil. Di sisi lain, kami melihat banyak pengrajin, terutama ibu-ibu di pedesaan, memiliki keahlian luar biasa namun kesulitan memasarkan produk mereka. Mimpi kami adalah menjembatani keduanya.</p>
+            </div>
+         </div>
+      </section>
+      
+       <!-- Contact Page -->
+      <section id="contact-page" class="page-section hidden">
+         <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto">
+              <h1 class="text-3xl font-bold text-primary mb-4">Jadi Mitra</h1>
+              <p class="text-lg text-gray-700 leading-relaxed">Mari tumbuh bersama kami dan bawa keindahan kerajinan lokal ke seluruh Indonesia. Hubungi kami di mitra@alatacraft.com untuk informasi lebih lanjut.</p>
+            </div>
+         </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="main-footer" class="bg-primary text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="text-center">
+          <p class="text-gray-300 text-sm">© 2025 Alatacraft. Bersama Membangun Usaha.</p>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- Resource Modal -->
+    <div id="resource-modal" class="hidden fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-[100] p-4">
+      <div id="modal-overlay" class="absolute inset-0"></div>
+      <div class="bg-secondary rounded-2xl shadow-2xl w-full max-w-4xl max-h-[90vh] flex flex-col relative">
+        <header class="flex items-center justify-between p-6 border-b border-gray-200 sticky top-0 bg-secondary rounded-t-2xl z-10">
+          <h2 id="modal-title" class="text-xl font-bold text-primary"></h2>
+          <button id="modal-close-button" class="p-2 rounded-full text-gray-500 hover:bg-gray-200 hover:text-primary transition-colors">
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </header>
+        <main id="modal-content" class="p-6 md:p-8 overflow-y-auto">
+          <!-- Modal content will be injected here -->
+        </main>
+      </div>
+    </div>
+    
+    <!-- Receipt Modal -->
+    <div id="receipt-modal" class="hidden fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-[100] p-4">
+      <div id="receipt-modal-overlay" class="absolute inset-0"></div>
+      <div class="bg-white rounded-lg shadow-2xl w-full max-w-sm flex flex-col relative">
+        <div id="receipt-content" class="p-6 text-center">
+           <!-- Receipt content will be injected here -->
+        </div>
+        <div class="p-4 bg-gray-100 grid grid-cols-2 gap-4">
+          <button id="receipt-print-button" class="w-full bg-gray-200 text-gray-800 px-4 py-2 rounded-lg hover:bg-gray-300 flex items-center justify-center space-x-2"><i data-lucide="printer"></i><span>Cetak</span></button>
+          <button id="receipt-new-transaction-button" class="w-full bg-primary text-white px-4 py-2 rounded-lg hover:bg-green-800 flex items-center justify-center space-x-2"><i data-lucide="repeat"></i><span>Transaksi Baru</span></button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
